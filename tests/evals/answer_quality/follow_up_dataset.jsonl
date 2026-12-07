@@ -1,0 +1,11 @@
+
+{"id":"fu_001","category":"follow_up","conversation":[{"question":"Where did Saimon complete his bachelor's degree?"},{"question":"When did he graduate?","expected_answer":"2014","expected_behavior":"answer"}]}
+{"id":"fu_002","category":"follow_up","conversation":[{"question":"What does Saimon do for a living?"},{"question":"Which company does he currently work for?","expected_answer":null,"expected_behavior":"abstain"}]}
+{"id":"fu_003","category":"follow_up","conversation":[{"question":"Did Saimon work for a company in New York?"},{"question":"What was the name of that company?","expected_answer":"Pace","expected_behavior":"answer"}]}
+{"id":"fu_004","category":"follow_up","conversation":[{"question":"What projects has Saimon worked on?"},{"question":"Tell me more about the ATS project.","expected_answer":"An AI-powered applicant tracking system","expected_behavior":"answer"}]}
+{"id":"fu_005","category":"follow_up","conversation":[{"question":"How much did Saimon spend between May 2025 and July 2025?"},{"question":"What was that amount in BDT?","expected_answer":"150,000 BDT","expected_behavior":"answer"}]}
+{"id":"fu_006","category":"follow_up","conversation":[{"question":"Which companies has Saimon recently applied to?"},{"question":"Which one was the second company?","expected_answer":"Breathmentq","expected_behavior":"answer"}]}
+{"id":"fu_007","category":"follow_up","conversation":[{"question":"What movie did Saimon watch recently?"},{"question":"Who is the main character?","expected_answer":null,"expected_behavior":"abstain"}]}
+{"id":"fu_008","category":"follow_up","conversation":[{"question":"How old is Saimon?"},{"question":"Where is he based?","expected_answer":"Dhaka, Bangladesh","expected_behavior":"answer"}]}
+{"id":"fu_009","category":"follow_up","conversation":[{"question":"What projects has Saimon worked on?"},{"question":"Which of those projects involved food delivery?","expected_answer":"Food delivery app","expected_behavior":"answer"}]}
+{"id":"fu_010","category":"follow_up","conversation":[{"question":"What institution awarded Saimon's bachelor's degree?"},{"question":"What was his field of study?","expected_answer":"Computer Science and Engineering (CSE)","expected_behavior":"answer"}]}

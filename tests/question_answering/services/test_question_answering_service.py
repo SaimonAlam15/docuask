@@ -58,7 +58,13 @@ async def test_llm_response(mocker):
     fake_llm_provider = mocker.MagicMock()
     fake_llm_response = LLMResponse(
         answer="Bangladesh became independent in 1971",
-        sources=[Source(document_title="Bangladesh Studies", document_chunk_index=1)],
+        sources=[
+            Source(
+                document_title="Bangladesh Studies",
+                document_chunk_index=1,
+                document_chunk_content="Bangladesh is a country that became independent in 1971.",
+            )
+        ],
     )
     fake_llm_provider.generate = mocker.AsyncMock(return_value=fake_llm_response)
 

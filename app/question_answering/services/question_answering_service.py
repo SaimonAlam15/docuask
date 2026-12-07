@@ -24,6 +24,18 @@ class QuestionAnsweringService:
         self.search_service = search_service
         self.conversation_service = conversation_service
 
+    def build_context(self, search_results) -> list[dict]:
+        return [
+            {
+                "document_id": document.id,
+                "document_title": document.title,
+                "document_chunk_content": chunk.content,
+                "document_chunk_headings": chunk.headings,
+                "document_chunk_index": chunk.chunk_index,
+            }
+            for chunk, document, _ in search_results
+        ]
+
     async def answer(self, question: str, conversation_id: UUID | None = None) -> LLMResponse:
         conversation_messages = []
         final_question = question
@@ -91,16 +103,9 @@ Rewritten question:
         if not search_results:
             return "No context found."
 
-        context = [
-            {
-                "document_id": document.id,
-                "document_title": document.title,
-                "document_chunk_content": chunk.content,
-                "document_chunk_headings": chunk.headings,
-                "document_chunk_index": chunk.chunk_index,
-            }
-            for chunk, document, _ in search_results
-        ]
+        context = self.build_context(search_results)
+
+        print("Input context>>>", context)
 
         prompt = f"""
 Answer the user's question using only the provided context which is in the form of a list of objects.
