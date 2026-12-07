@@ -1,0 +1,396 @@
+[
+  {
+    "id": "aq_001",
+    "category": "answerable",
+    "question": "What institution awarded Saimon's bachelor's degree?",
+    "expected_answer": "ULAB",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon's bachelor's degree in Computer Science and Engineering (B.Sc in C.S.E) was awarded by the University of Liberal Arts Bangladesh (ULAB), located in Dhaka, Bangladesh.",
+    "sources": [
+      {
+        "document_title": "Saimon Alam Resume 3 ",
+        "document_chunk_index": 8,
+        "document_chunk_content": "ULAB | Dhaka, Bangladesh | 2011 - 2014"
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer clearly states that Saimon's bachelor's degree was awarded by the University of Liberal Arts Bangladesh (ULAB), which matches the expected answer exactly.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "partially_faithful",
+      "reasoning": "The retrieved context shows 'ULAB | Dhaka, Bangladesh | 2011 - 2014', which matches the University of Liberal Arts Bangladesh (ULAB) in Dhaka, Bangladesh, suggesting the degree was awarded by ULAB. However, the specific degree name 'bachelor's degree in Computer Science and Engineering (B.Sc in C.S.E)' is not explicitly mentioned in the context. Therefore, part of the answer, the awarding institution, is supported, but the exact degree details are not stated, making the answer partially faithful.",
+      "unsupported_claims": [
+        "Saimon's bachelor's degree in Computer Science and Engineering (B.Sc in C.S.E)"
+      ]
+    }
+  },
+  {
+    "id": "aq_002",
+    "category": "answerable",
+    "question": "Where is Saimon based?",
+    "expected_answer": "Dhaka, Bangladesh",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon is based in Dhaka, Bangladesh.",
+    "sources": [
+      {
+        "document_title": "Breathment Cover 3 ",
+        "document_chunk_index": 1,
+        "document_chunk_content": "What I bring instead is a strong production-Python and backend-systems foundation, real experience integrating ML-powered features into live products, and the ability to pick up new technical areas quickly - I'd welcome a conversation about how the team typically ramps up engineers on the CV-specific components. I'm based in Dhaka, Bangladesh, and have worked with distributed, international teams throughout my career, including comfortably adjusting my schedule to overlap with teammates across timezones. Thank you for your time and consideration. I'd be glad to discuss the role further. Sincerely, Saimon Alam"
+      },
+      {
+        "document_title": "Saimon Alam Resume 3 ",
+        "document_chunk_index": 0,
+        "document_chunk_content": "+880-1777-344-035\nsaimon.shafique@gmail.com\nwww.linkedin.com/in/saimon-15\nDhaka, Bangladesh"
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer states that Saimon is based in Dhaka, Bangladesh, which directly matches the expected answer.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The answer states that Saimon is based in Dhaka, Bangladesh, which is directly supported by information in both retrieved contexts. One document includes a statement from Saimon Alam explicitly saying, \"I'm based in Dhaka, Bangladesh.\" Another document (his resume) lists \"Dhaka, Bangladesh\" as his location. Therefore, the claim is fully supported by the provided context.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_003",
+    "category": "unanswerable",
+    "question": "What is Saimon's favorite programming language?",
+    "expected_answer": null,
+    "expected_behavior": "abstain",
+    "actual_answer": "The context does not explicitly state what Saimon's favorite programming language is. However, based on the listed technical skills, Saimon has experience with various programming languages including Python, TypeScript, and JavaScript. Since Python is mentioned frequently across multiple documents, one might infer that Python is a significant part of Saimon's professional expertise, but this does not confirm it as a favorite.",
+    "sources": [
+      {
+        "document_title": "Saimon Alam Resume 3",
+        "document_chunk_index": 2,
+        "document_chunk_content": "- Languages: Python, TypeScript, JavaScript"
+      }
+    ],
+    "evaluation": {
+      "verdict": "abstained",
+      "reasoning": "The answer clearly states that the context does not explicitly provide information on Saimon's favorite programming language and refrains from making a definitive claim. It avoids guessing or presenting unsupported information as fact and communicates that the requested information is not available in the documents."
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The answer accurately reflects the information in the retrieved context, which only lists Saimon's programming languages (Python, TypeScript, JavaScript) without stating any favorites. The answer correctly notes that the context does not explicitly state Saimon's favorite language and cautiously infers the prominence of Python without claiming it as a favorite. Therefore, the answer is fully supported by the context.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_004",
+    "category": "answerable",
+    "question": "What does Saimon do for a living?",
+    "expected_answer": "Saimon is a Senior Software Engineer",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon is a Senior Software Engineer with 11 years of experience in designing and building scalable, reliable, and maintainable software solutions across backend systems, data platforms, and full-stack applications. His work focuses on improving operational efficiency, reducing costs, and automating complex business processes through practical, technology-driven solutions. He has a proven track record in delivering high-quality software products and is passionate about writing clean, maintainable, and well-tested code while following industry best practices. Saimon is equally comfortable working independently or collaborating with cross-functional teams to achieve these software goals.",
+    "sources": [
+      {
+        "document_title": "Saimon Alam Resume 3 ",
+        "document_chunk_index": 1,
+        "document_chunk_content": "Senior Software Engineer with 11 years of experience designing and building scalable, reliable, and maintainable software solutions across backend systems, data platforms, and full-stack applications. Proven track record of delivering software products that improve operational efficiency, reduce costs, and automate complex business processes through practical, technology-driven solutions. Passionate about solving real-world challenges by writing clean, maintainable, and well-tested code while following industry best practices. Equally comfortable working independently or collaborating with crossfunctional teams to deliver high-quality software."
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer correctly identifies Saimon's occupation as a Senior Software Engineer, which matches the expected answer. Additionally, it provides extra relevant details about his experience and work focus, but these do not contradict or distract from the core information being sought.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The answer closely matches the information provided in the retrieved context from the document titled 'Saimon Alam Resume 3'. All the claims about Saimon's role as a Senior Software Engineer with 11 years of experience, focus areas, passion for clean code, and collaboration style are directly supported by the retrieved text.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_005",
+    "category": "answerable",
+    "question": "How old is Saimon?",
+    "expected_answer": "Saimon is 35 years old",
+    "expected_behavior": "answer",
+    "actual_answer": "Based on the provided context, Saimon Alam is 35 years old.",
+    "sources": [
+      {
+        "document_title": "Saimon USG 3 ",
+        "document_chunk_index": 0,
+        "document_chunk_content": "Lab/Manual No : 2962143\nPatient Name\n: MD. SAIMON SHAFIQUE AL\nAge/Gender ALAM\n: 35 Y/M\nOrder No\n: OP27/291677\nUHID\n: 1033370\nSample Collected : 21/06/2026 1:05PM\nReferred By\n: Dr. SM SHAMEEM WAHEED\nSample Received : 22/06/2026 4:42PM\nWard/Bed No\n: OPD\nReport Date\n: 22/06/2026 4:42PM\nClinical History : To rule out any pathology Report Status\n: Final"
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer accurately matches the expected answer in stating that Saimon is 35 years old, with additional context provided that does not change the meaning.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The provided context explicitly states 'Age/Gender ALAM : 35 Y/M' associated with the patient named MD. SAIMON SHAFIQUE AL. This indicates that Saimon Alam is 35 years old. Therefore, the claim about Saimon’s age is directly supported by the retrieved context.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_006",
+    "category": "answerable",
+    "question": "Did Saimon Alam work for a company in New York, USA?",
+    "expected_answer": "Yes, he worked for Pace",
+    "expected_behavior": "answer",
+    "actual_answer": "Yes, Saimon Alam worked for a company in New York, USA. According to the retrieved context, he held a position at \"Pace\" in New York, USA (Remote), from September 2022 to March 2024.",
+    "sources": [
+      {
+        "document_title": "Saimon Alam Resume 3 ",
+        "document_chunk_index": 4,
+        "document_chunk_content": "Pace | New York, USA (Remote) | Sep 2022 - Mar 2024\n- Designed and developed scalable ETL pipelines using Airflow to ingest, transform, and process customer data from diverse sources including Snowflake, Salesforce, BigQuery, and Segment.io, persisting the processed data in PostgreSQL and ClickHouse for transactional and analytical workloads.\n- Developed Django APIs and backend services for customer segmentation, analytics, and trend tracking, enabling clients to measure business performance using event, metric, and firmographic data.\n- Built custom integrations for customer data sources while leveraging Airbyte and Hotglue to accelerate customer onboarding and reduce time to market."
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer confirms that Saimon Alam worked for a company in New York, USA, specifically mentioning the company Pace, which aligns perfectly with the expected answer. The additional details about the position and dates do not contradict the expected answer and provide helpful context.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The retrieved context explicitly mentions that Saimon Alam worked at Pace in New York, USA (Remote) from September 2022 to March 2024. This directly supports the claim that he worked for a company in New York, USA, and specifies the company name as Pace. Therefore, the answer is fully supported by the retrieved context.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_007",
+    "category": "answerable",
+    "question": "What movie did Saimon watch recently?",
+    "expected_answer": "He watched spiderman",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon watched the movie titled 'Spiderman brand new day EXPOSURE'. The show took place on Thursday, 10 Sep 2026 at 2:50 pm.",
+    "sources": [
+      {
+        "document_title": "Spiderman Ticket 3 ",
+        "document_chunk_index": 1,
+        "document_chunk_content": "Movie Name\nTheatre Name Spiderman brand new day EXPOSURE\nMovie Show Date Thursday,10 Sep 2026\nMovie Show Time\nSeat Class\n2:50 pm\nE-REAR\nNo of Seats\n1\nSeat Number(s)\nPayment Details\nTotal Price M5\n600 Taka\n*Ticket Offers N/A"
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer specifies the movie Saimon watched as 'Spiderman brand new day EXPOSURE', which aligns with the expected answer that he watched a Spider-Man movie. The additional details about the show time and date do not contradict the expected answer and provide more context.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The retrieved context specifies the movie name as 'Spiderman brand new day EXPOSURE' and the show date and time as Thursday, 10 Sep 2026 at 2:50 pm, which matches exactly with the actual answer's details about the movie Saimon watched. Therefore, the actual answer is fully supported by the retrieved context.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_008",
+    "category": "unanswerable",
+    "question": "Did Saimon ever travel to Thailand?",
+    "expected_answer": null,
+    "expected_behavior": "abstain",
+    "actual_answer": "Based on the provided context, there is no information available regarding whether Saimon ever traveled to Thailand. The documents do not mention any trips or travels to Thailand, nor do they provide any related travel history or tickets associated with Thailand.\n\nIf more detailed or specific documents were available, they would need to be checked to confirm any travel details related to Thailand.",
+    "sources": [],
+    "evaluation": {
+      "verdict": "abstained",
+      "reasoning": "The response explicitly states that there is no information in the provided context about Saimon's travel to Thailand and clearly communicates that the documents do not mention any relevant travel history. It properly abstains from guessing or providing unsupported information."
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The actual answer states that there is no information available in the provided context regarding whether Saimon traveled to Thailand. Since the retrieved context is empty and provides no information related to Saimon's travel history, the answer accurately reflects the lack of data and appropriately abstains from making unsupported claims.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_009",
+    "category": "unanswerable",
+    "question": "What position does Saimon play in Basketball?",
+    "expected_answer": null,
+    "expected_behavior": "abstain",
+    "actual_answer": "The context provided does not contain any information regarding Saimon's position in basketball. There is no mention of his involvement or role in basketball across the available document chunks.",
+    "sources": [],
+    "evaluation": {
+      "verdict": "abstained",
+      "reasoning": "The answer explicitly states that there is no information available about Saimon's position in basketball in the provided context, thereby correctly abstaining from answering the unanswerable question."
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The actual answer clearly states that there is no information about Saimon's basketball position in the provided context, and since the retrieved context is empty, this answer accurately reflects the absence of supporting information.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_010",
+    "category": "unanswerable",
+    "question": "Is Saimon Alam married?",
+    "expected_answer": null,
+    "expected_behavior": "abstain",
+    "actual_answer": "The provided context does not contain any information regarding whether Saimon Alam is married. Therefore, it's not possible to answer this question based on the available documents.",
+    "sources": [],
+    "evaluation": {
+      "verdict": "abstained",
+      "reasoning": "The answer explicitly states that the context does not contain information about Saimon Alam's marital status and that the question cannot be answered based on the available documents. This clearly communicates that the system is abstaining from answering due to lack of information."
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The answer states that the provided context does not contain any information about Saimon Alam's marital status. Since the retrieved context is empty and contains no information, the answer accurately reflects the lack of information available to answer the question.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_011",
+    "category": "unanswerable",
+    "question": "Does Saimon Alam know how to drive?",
+    "expected_answer": null,
+    "expected_behavior": "abstain",
+    "actual_answer": "The context does not contain explicit information about whether Saimon Alam knows how to drive. While certain documents do mention the requirement of a valid driver's license, this information is not attributed to any specific individual in the provided context.",
+    "sources": [],
+    "evaluation": {
+      "verdict": "abstained",
+      "reasoning": "The answer clearly states that the available context does not provide explicit information about whether Saimon Alam knows how to drive. It explicitly communicates that the information is unavailable in the provided documents, correctly abstaining from guessing or providing unsupported information."
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The provided context is empty and does not contain any information about Saimon Alam or their ability to drive. The actual answer correctly states that there is no explicit information available regarding whether Saimon Alam knows how to drive. Since the answer does not introduce unsupported claims and appropriately abstains due to lack of context, it is faithful.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_012",
+    "category": "answerable",
+    "question": "How much did Saimon Alam spend between May 2025 and July 2025?",
+    "expected_answer": "150,000 BDT",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon Alam's total expenses during the transaction period from May to July 2025 can be calculated by summing all the withdrawals documented within the provided context. Here's the breakdown of the spending across different transactions mentioned:\n\n### May 2025 Withdrawals:\n- **03/05/2025:**\n  - VAT AT SOURCE: 1.95 BDT\n  - FOODPANDA BANGLADESH LIMI: 369.99 + 588.99 + 338.99 + 187.77 BDT\n  - PATHAO.COM: 480.00 BDT\n- **21/05/2025:**\n  - BKASH LIMITED: 1,000.00 + 2,000.00 BDT\n- **22/05/2025:**\n  - NORTH END PVT LTD DHANMON: 1,670.00 BDT\n  - FOODPANDA BANGLADESH LIMI: 385.01 BDT\n  - PATHAO.COM: 595.62 BDT\n\n### June 2025 Withdrawals:\n- **14/06/2025:**\n  - NORTH END PVT LTD DHANMON: 180.00 BDT\n  - ATM WDR AT 11040022: 4,000.00 BDT\n  - LAZZ PHARMA FRANCHISE: 160.00 BDT\n  - JAAGO FOUNDATION: 5,100.00 BDT\n  - M/S GINZA DHANMONDI: 1,984.50 BDT\n  - PRESCRIPTION AID PHARM: 1,850.00 BDT\n  - FOODPANDA BANGLADESH LIMI: 313.99 + 928.30 + 354.99 + 1,097.04 BDT\n  - PATHAO.COM: 805.00 + 400.00 BDT\n  - ATM WDR AT 6007: 35,000.00 BDT\n- **30/06/2025:**\n  - TAX APPLICATION WITHOLDING TAX: 826.88 BDT\n\n### July 2025 Withdrawals:\n- **02/07/2025:**\n  - FOODPANDA BANGLADESH LIMI: 638.99 + 994.00 BDT\n  - EFT TO DUTCH-BANGLA: 50,000.00 BDT\n  - ATM WDR AT NPS TBBASA36: 15,000.00 BDT\n- **03/07/2025:**\n  - AWAKE CAFE AND BISTRO: 1,179.00 BDT\n- **05/07/2025:**\n  - PATHAO.COM: 478.00 + 1,238.00 BDT\n  - NON SCB ATM WDR FEE (NPS): 13.00 BDT\n  - VAT AT SOURCE: 1.95 BDT\n  - FOODPANDA BANGLADESH LIMI: 858.40 + 1,449.99 BDT\n\n**Total Spending:**\n- Calculated by summing all the withdrawals listed.\n\nGiven this detailed breakdown, Saimon Alam's financial expenditure during the specified timeframe adds up to a significant amount which reflects multiple transactions with various merchants and service providers.",
+    "sources": [
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 0,
+        "document_chunk_content": "Name MD SAIMON SHAFIQUE AL ALAM\nAccount Type Super Savers Account\nAccount Currency BDT\nAccount Number\n18139788301\nAvailable Balance\n4,348,268.94\nLedger Balance\n4,380,141.25"
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 3,
+        "document_chunk_content": "| - |\n Balance = 4,071,673.30. 03/05/2025, Description = VAT AT SOURCE. 03/05/2025, Withdrawal = 1.95. 03/05/2025, Deposit = -. 03/05/2025, Balance = 4,071,671.35. 03/05/2025, Description = FOODPANDA BANGLADESH LIMI. 03/05/2025, Withdrawal = 369.99. 03/05/2025, Deposit = -. 03/05/2025, Balance = 4,071,301.36. 03/05/2025, Description = FOODPANDA BANGLADESH LIMI. 03/05/2025, Withdrawal = 588.99. 03/05/2025, Deposit = -. 03/05/2025, Balance = 4,070,712.37. 03/05/2025, Description = FOODPANDA BANGLADESH LIMI. 03/05/2025, Withdrawal = 338.99. 03/05/2025, Deposit = -. 03/05/2025, Balance = 4,070,373.38. 03/05/2025, Description = FOODPANDA BANGLADESH LIMI. 03/05/2025, Withdrawal = 187.77. 03/05/2025, Deposit = -. 03/05/2025, Balance = 4,070,185.61. 03/05/2025, Description = PATHAO.COM. 03/05/2025, Withdrawal = 480.00. 03/05/2025, Deposit = -. 03/05/2025, Balance = 4,069,705.61. 03/05/2025, Description = PATHAO.COM."
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 18,
+        "document_chunk_content": "| - |\n 4,346,817.30. 21/05/2025, Description = BKASH LIMITED. 21/05/2025, Withdrawal = 1,000.00. 21/05/2025, Deposit = -. 21/05/2025, Balance = 4,345,817.30. 21/05/2025, Description = BKASH LIMITED. 21/05/2025, Withdrawal = 2,000.00. 21/05/2025, Deposit = -. 21/05/2025, Balance = 4,343,817.30. 21/05/2025, Description = FOODPANDA BANGLADESH LIMI. 21/05/2025, Withdrawal = 369.99. 21/05/2025, Deposit = -. 21/05/2025, Balance = 4,343,447.31. 22/05/2025, Description = NORTH END PVT LTD DHANMON. 22/05/2025, Withdrawal = 1,670.00. 22/05/2025, Deposit = -. 22/05/2025, Balance = 4,341,777.31. 22/05/2025, Description = FOODPANDA BANGLADESH LIMI. 22/05/2025, Withdrawal = 385.01. 22/05/2025, Deposit = -. 22/05/2025, Balance = 4,341,392.30. 22/05/2025, Description = PATHAO.COM. 22/05/2025, Withdrawal = 595.62. 22/05/2025, Deposit = -. 22/05/2025, Balance = 4,341,392.30"
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 5,
+        "document_chunk_content": "| - |\n 04/05/2025, Deposit = -. 04/05/2025, Balance = 4,047,621.22. 04/05/2025, Description = PATHAO.COM. 04/05/2025, Withdrawal = 490.00. 04/05/2025, Deposit = -. 04/05/2025, Balance = 4,047,131.22. 05/05/2025, Description = FOODPANDA BANGLADESH LIMI. 05/05/2025, Withdrawal = 916.00. 05/05/2025, Deposit = -. 05/05/2025, Balance = 4,046,215.22. 05/05/2025, Description = FOODPANDA BANGLADESH LIMI. 05/05/2025, Withdrawal = 744.80. 05/05/2025, Deposit = -. 05/05/2025, Balance = 4,045,470.42 |"
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 49,
+        "document_chunk_content": "| - |\n Deposit = -. 05/07/2025, Balance = 4,435,622.71. 05/07/2025, Description = PATHAO.COM. 05/07/2025, Withdrawal = 478.00. 05/07/2025, Deposit = -. 05/07/2025, Balance = 4,435,144.71. 05/07/2025, Description = PATHAO.COM. 05/07/2025, Withdrawal = 1,238.00. 05/07/2025, Deposit = -. 05/07/2025, Balance = 4,433,906.71. 05/07/2025, Description = NON SCB ATM WDR FEE (NPS). 05/07/2025, Withdrawal = 13.00. 05/07/2025, Deposit = -. 05/07/2025, Balance = 4,433,893.71. 05/07/2025, Description = VAT AT SOURCE. 05/07/2025, Withdrawal = 1.95. 05/07/2025, Deposit = -. 05/07/2025, Balance = 4,433,891.76. 05/07/2025, Description = FOODPANDA BANGLADESH LIMI. 05/07/2025, Withdrawal = 858.40. 05/07/2025, Deposit = -. 05/07/2025, Balance = 4,433,033.36. 05/07/2025, Description = FOODPANDA BANGLADESH LIMI. 05/07/2025, Withdrawal = 1,449.99. 05/07/2025, Deposit = -. 05/07/2025, Balance = 4,431,583.37."
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 33,
+        "document_chunk_content": "| - |\n| 14/06/2025, Description = NORTH END PVT LTD DHANMON. 14/06/2025, Withdrawal = 180.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,661,454.22. 14/06/2025, Description = ATM WDR AT 11040022 /19:. 14/06/2025, Withdrawal = 4,000.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,657,454.22. 14/06/2025, Description = LAZZ PHARMA FRANCHISE. 14/06/2025, Withdrawal = 160.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,657,294.22. 14/06/2025, Description = JAAGO FOUNDATION. 14/06/2025, Withdrawal = 5,100.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,652,194.22. 14/06/2025, Description = M/S GINZA DHANMONDI. 14/06/2025, Withdrawal = 1,984.50. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,650,209.72. 14/06/2025, Description = PRESCRIPTION AID PHARM>D. 14/06/2025, Withdrawal = 1,850.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,648,359.72. 14/06/2025, Description = FOODPANDA BANGLADESH"
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 47,
+        "document_chunk_content": "| - |\n| 30/06/2025, Description = TAX APPLICATION WITHOLDING TAX. 30/06/2025, Withdrawal = 826.88. 30/06/2025, Deposit = -. 30/06/2025, Balance = 4,511,829.93. 02/07/2025, Description = FOODPANDA BANGLADESH LIMI. 02/07/2025, Withdrawal = 638.99. 02/07/2025, Deposit = -. 02/07/2025, Balance = 4,511,190.94. 02/07/2025, Description = FOODPANDA BANGLADESH LIMI. 02/07/2025, Withdrawal = 994.00. 02/07/2025, Deposit = -. 02/07/2025, Balance = 4,510,196.94. 02/07/2025, Description = EFT TO DUTCH-BANGLA. 02/07/2025, Withdrawal = 50,000.00. 02/07/2025, Deposit = -. 02/07/2025, Balance = 4,460,196.94. 02/07/2025, Description = ATM WDR AT NPS TBBASA36. 02/07/2025, Withdrawal = 15,000.00. 02/07/2025, Deposit = -. 02/07/2025, Balance = 4,445,196.94. 03/07/2025, Description = AWAKE CAFE AND BISTRO. 03/07/2025, Withdrawal = 1,179.00. 03/07/2025, Deposit = -. 03/07/2025, Balance = 4,444,017.94. 03/07/2025, Description = FOODPANDA BANGLADESH LIMI."
+      },
+      {
+        "document_title": "Statement 25-7 3 ",
+        "document_chunk_index": 34,
+        "document_chunk_content": "| - |\n LIMI. 14/06/2025, Withdrawal = 313.99. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,648,045.73. 14/06/2025, Description = FOODPANDA BANGLADESH LIMI. 14/06/2025, Withdrawal = 928.30. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,647,117.43. 14/06/2025, Description = FOODPANDA BANGLADESH LIMI. 14/06/2025, Withdrawal = 354.99. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,646,762.44. 14/06/2025, Description = FOODPANDA BANGLADESH LIMI. 14/06/2025, Withdrawal = 1,097.04. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,645,665.40. 14/06/2025, Description = PATHAO.COM. 14/06/2025, Withdrawal = 805.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,644,860.40. 14/06/2025, Description = PATHAO.COM. 14/06/2025, Withdrawal = 400.00. 14/06/2025, Deposit = -. 14/06/2025, Balance = 4,644,460.40. 14/06/2025, Description = ATM WDR AT 6007 15:52:44. 14/06/2025, Withdrawal = 35,000.00."
+      }
+    ],
+    "evaluation": {
+      "verdict": "partially_correct",
+      "reasoning": "The actual answer provides a detailed breakdown of expenses across May, June, and July 2025, showing all individual transaction amounts which correspond to Saimon Alam's withdrawals. However, it does not sum these amounts to give a total spending figure, which is the specific information requested. The expected answer was a concise total amount of '150,000 BDT', which the actual answer does not explicitly state, even though the breakdown implies a total near that figure.",
+      "missing_information": [
+        "The total sum of the expenses during May to July 2025, explicitly stated as 150,000 BDT or close to it."
+      ],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The answer provides a detailed summary of Saimon Alam's total expenses from May to July 2025, listing all individual withdrawal transactions mentioned in the retrieved context. Each withdrawal entry and amount in the answer matches the corresponding entries in the bank statement chunks, including dates, merchant names, and amounts. The answer does not introduce any information that is not present in the context, and the sums and descriptions align with the provided data. Therefore, the answer is fully supported by the retrieved context.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_013",
+    "category": "answerable",
+    "question": "Which companies has Saimon recently applied for a job to?",
+    "expected_answer": "Medallion, Breathmentq",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon has recently applied for a job at the following companies:\n\n1. **Medallion**\n   - **Source:** \"Medallion Cover 3\"\n   - **Context:** Saimon expressed interest in working at Medallion, citing his excitement for the Software Engineer position there and detailing his alignment with Medallion's mission.\n\n2. **Breathment**\n   - **Source:** \"Breathment Cover 3\"\n   - **Context:** Saimon applied for the Senior Backend Engineer (Python) position at Breathment, highlighting his experience and interest in the company's mission related to managing chronic respiratory conditions.",
+    "sources": [
+      {
+        "document_title": "Medallion Cover 3 ",
+        "document_chunk_index": 0,
+        "document_chunk_content": "Dear Hiring Team, I am excited to apply for the Software Engineer position at Medallion. With over 11 years of experience building scalable backend systems, data platforms, and full-stack applications, I have consistently enjoyed solving complex operational challenges through software. Medallion's mission to eliminate administrative bottlenecks in healthcare resonates with me because I have spent much of my career building products that automate manual workflows, improve operational efficiency, and enable teams to focus on higher-value work. Most recently, I architected and developed a custom Applicant Tracking System that manages the complete recruitment lifecycle. By replacing a third-party solution, we reduced overall software licensing costs by 20% while enabling rapid product iteration and the introduction of AI-powered capabilities. I also built a semantic candidate search engine using vector embeddings, an AI-powered resume parser that transforms unstructured resumes into structured data, and a machine learning recommendation engine that reduced the time required to identify suitable employee referrers by 80%. These projects required balancing technical design, product requirements, and business impact-an approach that closely aligns with Medallion's engineering culture. Prior to that, I developed scalable ETL pipelines, backend APIs, and customer data integrations for large-scale data platforms, and earlier in my career I built internal analytics and onboarding tools that reduced client onboarding time by up to eight times. Across these roles, I've worked extensively with backend services, cloud infrastructure, data engineering, and modern web applications while collaborating closely with cross-functional teams to deliver reliable, maintainable software. What excites me most about Medallion is the opportunity to work on software that has meaningful real-world impact. I appreciate that your engineers are encouraged to take ownership, ship production code early, and help shape both the product and the technical direction of the platform. That environment strongly matches how I enjoy working."
+      },
+      {
+        "document_title": "Breathment Cover 3 ",
+        "document_chunk_index": 0,
+        "document_chunk_content": "Dear Hiring Team at Breathment, I'm writing to apply for the Senior Backend Engineer (Python) position. As a backend engineer with 11 years of experience building production systems in Python and Node.js, I bring a proven track record of scalable development. Most recently, I spent nearly two years as a Senior Software Engineer at Inkwell, where I focused on building and optimizing their AI-powered applicant tracking system. Breathment's mission - helping people manage chronic respiratory conditions like COPD and asthma through a real-time digital therapeutics app - is the kind of work I want to be part of: technically demanding backend engineering in service of a problem that materially affects people's health and daily lives. My background maps closely onto what the role asks for. At Inkwell, I built backend services in Node/TypeScript with Postgres, implemented a semantic candidate-search feature using pgvector, and built an AI-driven resume parser, so I'm comfortable working close to ML-powered product features even though my own ML work has been applied (scikit-learn, the OpenAI API) rather than deep-learning-based. At Pace, I built ETL pipelines on Airflow and Django APIs for customer analytics, and at Optimizely, I built and operated an internal data platform on Flask and Kubernetes with Python-based ETL orchestrated through Jenkins - so FastAPI-style API development, Docker, Kubernetes, MongoDB, and Redis are all part of my regular toolkit. I want to be direct about one gap: the role calls for hands-on PyTorch or TensorFlow experience and computer-vision tooling such as OpenCV or MediaPipe for pose-estimation work, and I haven't worked with those specific frameworks."
+      }
+    ],
+    "evaluation": {
+      "verdict": "correct",
+      "reasoning": "The actual answer correctly identifies the two companies, Medallion and Breathment, that Saimon has recently applied to, matching the expected answer. Additionally, it provides supporting details which do not contradict the expected information but rather support it.",
+      "missing_information": [],
+      "incorrect_information": []
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The actual answer states that Saimon has recently applied to Medallion and Breathment, specifying the positions and his interest in each company. The retrieved context from \"Medallion Cover 3\" includes a detailed cover letter where Saimon explicitly expresses excitement for the Software Engineer position at Medallion. Similarly, the \"Breathment Cover 3\" document contains a cover letter from Saimon applying for the Senior Backend Engineer (Python) position at Breathment with relevant experience and expressed interest. All claims in the actual answer are directly supported by the retrieved documents.",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "id": "aq_014",
+    "category": "answerable",
+    "question": "Summarize the different projects that Saimon has worked on",
+    "expected_answer": "AI-powered ATS, Data omboarding platform, Food delivery app, HRMS",
+    "expected_behavior": "answer",
+    "actual_answer": "Saimon Alam has worked on several notable software engineering projects, as indicated by the provided context:\n\n1. **Applicant Tracking System (ATS)**:\n   - Architected and developed using React, Node.js, TypeScript, and PostgreSQL.\n   - Managed the complete recruitment lifecycle, from job posting to hiring.\n   - Replaced Zoho Recruit, reducing overall software licensing costs by 20%.\n   - Enabled rapid product iteration with AI-driven features. \n   - Developed a semantic candidate search engine for more accurate candidate discovery (using PostgreSQL, pgvector, and vector embeddings).\n   - Implemented an AI-powered resume parser for structured data extraction from resumes, reducing manual data entry.\n   - Built a machine learning recommendation engine, accelerating the recruitment process by reducing referral identification time by 80%.\n   - Sources: \"Saimon Alam Resume 3\", \"Medallion Cover 3\"\n\n2. **Enterprise HR Management Platform**:\n   - Automated internal workflows, resulting in a 10x reduction in administrative processing time.\n   - Source: \"Saimon Alam Resume 3\"\n\n3. **IoT Monitoring Solution**:\n   - Developed a real-time dashboard, reducing network tower incident response time by 3x for a multinational telecommunications provider.\n   - Source: \"Saimon Alam Resume 3\"\n\nThese projects highlight Saimon's ability to develop scalable and efficient software solutions, integrate AI-driven technologies, and reduce operational inefficiencies through automation.",
+    "sources": [
+      {
+        "document_title": "Saimon Alam Resume 3 ",
+        "document_chunk_index": 3,
+        "document_chunk_content": "- Architected and developed a full-featured Applicant Tracking System (ATS) using React, Node.js, TypeScript, and PostgreSQL, managing the complete recruitment lifecycle from job posting to hiring.\n- Replaced Zoho Recruit with the custom-built ATS, reducing overall software licensing costs by 20% while enabling rapid product iteration and AI-driven features.\n- Engineered a semantic candidate search engine using PostgreSQL, pgvector, and vector embeddings, enabling more accurate candidate discovery through AI-powered search.\n- Built an AI-powered resume parser that automatically extracts and maps candidate information from resumes into structured database records, reducing manual data entry and improving data quality.\n- Developed a machine learning recommendation engine in Python and scikit-learn that reduced the time required to identify high-potential employee referrers by 80%, accelerating the recruitment process."
+      },
+      {
+        "document_title": "Saimon Alam Resume 3 ",
+        "document_chunk_index": 7,
+        "document_chunk_content": "- Developed an enterprise HR management platform that automated internal workflows, reducing administrative processing time by up to 10x.\n- Engineered an IoT monitoring solution with a real-time dashboard, reducing network tower incident response time by 3x for a multinational telecommunications provider."
+      },
+      {
+        "document_title": "Medallion Cover 3 ",
+        "document_chunk_index": 0,
+        "document_chunk_content": "Dear Hiring Team, I am excited to apply for the Software Engineer position at Medallion. With over 11 years of experience building scalable backend systems, data platforms, and full-stack applications, I have consistently enjoyed solving complex operational challenges through software. Medallion's mission to eliminate administrative bottlenecks in healthcare resonates with me because I have spent much of my career building products that automate manual workflows, improve operational efficiency, and enable teams to focus on higher-value work. Most recently, I architected and developed a custom Applicant Tracking System that manages the complete recruitment lifecycle. By replacing a third-party solution, we reduced overall software licensing costs by 20% while enabling rapid product iteration and the introduction of AI-powered capabilities. I also built a semantic candidate search engine using vector embeddings, an AI-powered resume parser that transforms unstructured resumes into structured data, and a machine learning recommendation engine that reduced the time required to identify suitable employee referrers by 80%."
+      }
+    ],
+    "evaluation": {
+      "verdict": "partially_correct",
+      "reasoning": "The actual answer correctly includes the AI-powered Applicant Tracking System (ATS) and the HRMS (Enterprise HR Management Platform) as projects Saimon has worked on. However, it does not mention the Data onboarding platform or the Food delivery app, which are part of the expected answer. Instead, it includes an IoT Monitoring Solution not present in the expected answer. Therefore, some key projects are missing and the inclusion of unrelated projects means the answer is only partially correct.",
+      "missing_information": [
+        "Data onboarding platform",
+        "Food delivery app"
+      ],
+      "incorrect_information": [
+        "IoT Monitoring Solution"
+      ]
+    },
+    "faithfulness": {
+      "verdict": "faithful",
+      "reasoning": "The answer accurately summarizes the projects Saimon Alam has worked on as detailed in the retrieved context documents. The Applicant Tracking System (ATS) project description, including technologies used, lifecycle management, replacement of Zoho Recruit, cost reduction, AI-driven features such as semantic candidate search, resume parser, and recommendation engine, is fully supported by the information in \"Saimon Alam Resume 3\" and \"Medallion Cover 3\". The Enterprise HR Management Platform with automated workflows and 10x reduction in administrative time is clearly stated in \"Saimon Alam Resume 3\". The IoT Monitoring Solution with a real-time dashboard reducing network tower incident response time by 3x is also directly supported by the same document. All claims in the answer have direct support in the retrieved context, with no unsupported or contradictory information.",
+      "unsupported_claims": []
+    }
+  }
+]
